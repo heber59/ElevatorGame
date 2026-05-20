@@ -270,3 +270,15 @@ crea sensación de oportunidad única.
 Pero:
 
 payout real viene del Math Engine.
+
+separación correcta
+Backend decide:
+outcomes,
+premios,
+RTP,
+RNG.
+AI decide:
+experiencia,
+narrativa,
+pacing,
+ambientación.
