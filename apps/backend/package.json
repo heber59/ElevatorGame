@@ -16,6 +16,7 @@
     "ioredis": "^5.10.1",
     "nanoid": "^5.1.11",
     "pg": "^8.21.0",
+    "shared": "workspace:*",
     "socket.io": "^4.8.3",
     "zod": "^4.4.3"
   },
